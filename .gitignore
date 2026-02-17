@@ -1,0 +1,10 @@
+# Create .gitignore
+cat > .gitignore << EOF
+# n8n sensitive files
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# environment files
+.env
+EOF
